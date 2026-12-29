@@ -54,3 +54,4 @@ startup: services
 timeout: 120
 udev: true
 usb: true
+supervisor_api_tcp: false
